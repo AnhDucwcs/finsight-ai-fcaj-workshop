@@ -1,37 +1,31 @@
 ---
-title: "Chia sẻ, đóng góp ý kiến"
+title: "Chia sẻ & Góp ý"
 date: 2026-07-30
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
 
-Sau khoảng thời gian gắn bó với chương trình **First Cloud AI Journey (FCAJ)**, tôi xin gửi lại một số chia sẻ và cảm nhận cá nhân. Hy vọng những góp ý này sẽ phần nào giúp ban tổ chức hoàn thiện và phát triển chương trình tốt hơn trong các mùa tiếp theo.
+Khép lại chương trình **First Cloud AI Journey (FCAJ)**, tôi xin gửi lại một số đánh giá và phản hồi khách quan. Hy vọng những thông tin này sẽ hỗ trợ ban tổ chức trong việc tối ưu hóa và phát triển các kỳ FCAJ tiếp theo.
 
-### Đánh giá chung
+### Đánh giá tổng quan
 
-**1. Môi trường học tập và làm việc**  
-Môi trường mà FCAJ mang lại thực sự rất chuyên nghiệp, thân thiện và năng động. Việc được tham gia trực tiếp tại các không gian như văn phòng Bitexco mang lại cảm giác hứng khởi. Các thành viên luôn cởi mở chia sẻ kiến thức, không có khoảng cách quá lớn giữa diễn giả và người tham gia, giúp tôi cảm thấy tự tin hơn khi trao đổi.
+**1. Môi trường làm việc chuyên nghiệp**  
+FCAJ đã cung cấp một môi trường đào tạo chuyên nghiệp và tiêu chuẩn. Các không gian thực hành tại Bitexco đáp ứng tốt yêu cầu kỹ thuật. Đội ngũ chuyên gia và mentor luôn thể hiện sự cởi mở, tạo điều kiện thuận lợi cho việc trao đổi kiến thức chuyên môn mà không gặp rào cản giao tiếp.
 
-**2. Sự hỗ trợ của mentor và ban tổ chức**  
-Ban tổ chức và các anh chị mentor đã làm rất tốt vai trò dẫn dắt. Mỗi khi có khúc mắc về kỹ thuật hay định hướng triển khai (đặc biệt là trong tuần lễ Agentic AI Build Week), các mentor luôn sẵn sàng hướng dẫn tận tình, định hướng giải pháp thay vì chỉ đưa ra câu trả lời có sẵn. Sự chu đáo trong khâu hậu cần cũng là một điểm cộng rất lớn.
+**2. Tính thực tiễn của kiến thức**  
+Toàn bộ nội dung chương trình, từ thiết kế Cloud Architecture đến tích hợp GenAI/Agentic AI, đều mang tính ứng dụng cao và bám sát nhu cầu công nghiệp hiện tại. Đây là sự bổ sung quan trọng cho kiến thức nền tảng tại trường đại học, cung cấp lợi thế cạnh tranh thiết thực cho định hướng nghề nghiệp kỹ thuật.
 
-**3. Mức độ hữu ích của kiến thức**  
-Các nội dung được truyền tải, từ thiết kế kiến trúc hệ thống (Cloud Architecture) đến việc ứng dụng AI hiện đại, hoàn toàn sát với xu hướng công nghệ hiện nay. Khối lượng kiến thức này không chỉ bổ trợ rất tốt cho việc học trên trường mà còn cung cấp hành trang vững chắc để bước vào môi trường làm việc thực tế.
+### Phản hồi chi tiết
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Chương trình tạo ra nhiều thử thách thực tế (ví dụ như Hackathon) ép buộc người tham gia phải bước ra khỏi vùng an toàn. Nhờ đó, tôi đã rèn luyện được khả năng làm việc dưới áp lực, kỹ năng làm việc nhóm, và cách trình bày (pitching) một dự án công nghệ hoàn chỉnh.
+* **Yếu tố đáp ứng tốt nhất:**  
+Chương trình cung cấp nguồn tài liệu phong phú và đội ngũ mentor luôn sẵn sàng hỗ trợ giải đáp các vướng mắc kỹ thuật một cách kịp thời.
+* **Đề xuất cải thiện:**  
+Nhịp độ của một số buổi workshop chuyên sâu diễn ra khá nhanh. Đề xuất ban tổ chức cung cấp tài liệu đọc trước (pre-reading) hoặc các video hướng dẫn cơ bản để học viên mới làm quen với AWS có thể dễ dàng nắm bắt kiến trúc hệ thống hơn.
+* **Mức độ khuyến nghị:**  
+Tôi hoàn toàn khuyến nghị chương trình này. Đây là cơ hội phát triển toàn diện cho những cá nhân có định hướng chuyên sâu về Cloud và AI, đồng thời muốn mở rộng mạng lưới chuyên gia trong ngành.
 
-### Một số câu hỏi đánh giá
+### Đề xuất mở rộng
 
-* **Điều bạn hài lòng nhất trong chương trình?**  
-Sự nhiệt tình của dàn diễn giả/mentor chất lượng cùng với các thử thách thực chiến bám sát thực tế (thay vì chỉ học lý thuyết suông).
-* **Điều bạn nghĩ ban tổ chức cần cải thiện cho các lứa sau?**  
-Nên có thêm một số tài liệu chuẩn bị (pre-reading) gửi cho người tham gia trước các buổi workshop chuyên sâu để mọi người dễ dàng theo kịp nhịp độ nhanh của chương trình.
-* **Nếu giới thiệu cho bạn bè, bạn có khuyên họ tham gia không? Vì sao?**  
-Chắc chắn có. FCAJ là một bước đệm hoàn hảo cho bất kỳ ai muốn nắm bắt xu hướng Cloud và AI, đồng thời mở rộng mối quan hệ với các chuyên gia trong ngành.
-
-### Đề xuất & mong muốn
-
-* **Đề xuất:** Cần có thêm nhiều buổi networking hoặc các hoạt động team-building nhẹ nhàng xen kẽ để các thành viên giữa các nhóm khác nhau có cơ hội giao lưu, kết nối nhiều hơn.
-* **Mong muốn:** Rất mong FCAJ sẽ tiếp tục duy trì và mở rộng thêm các khóa đào tạo nâng cao (Advanced level) dành cho các cựu thành viên của chương trình trong tương lai.
+* Đề xuất bổ sung các khoảng thời gian networking tiêu chuẩn giữa các phiên làm việc để tăng cường sự tương tác chéo và chia sẻ kinh nghiệm giữa các nhóm.
+* Đề xuất triển khai thêm các chương trình đào tạo nâng cao (Advanced/Alumni level) nhằm duy trì và phát triển năng lực cho cộng đồng cựu học viên.

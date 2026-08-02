@@ -6,31 +6,29 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Throughout my participation in the **First Cloud AI Journey (FCAJ)** program, I had a valuable opportunity to learn, practice, and apply professional knowledge regarding Cloud and Artificial Intelligence to real-world scenarios.
+Looking back at the entire process of participating in the **First Cloud AI Journey (FCAJ)** program, I highly value the opportunity to access and practice modern technologies in Cloud and Artificial Intelligence.
 
-I participated in in-depth workshops, Hackathons, and hands-on research on building applications based on AWS and AI services. Through these activities, I significantly improved my skills, including system design thinking (Cloud Architecture), AI application programming (Agentic AI), and teamwork.
+Through deep-dive workshops and sharing sessions from the teams participating in the Hackathons, I have significantly improved my system architecture thinking (Cloud Architecture), Agentic AI application development skills, and collaboration capabilities in a team environment.
 
-Regarding work ethics, I consistently strived to complete assigned tasks successfully, proactively sought out new knowledge, and actively communicated with speakers, mentors, and teammates to enhance work quality.
+Regarding my professional attitude, I consistently ensure the completion of assigned tasks while proactively discussing and absorbing feedback from experts. Below is an objective evaluation of my competency development throughout the program:
 
-Below is an objective self-evaluation of my participation in the program:
-
-| No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
+| No. | Criteria                            | Detailed Self-Reflection                                                                         | Good | Fair | Average |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
-| 1   | **Professional Knowledge & Skills** | Quickly grasped new concepts about Cloud, AI and applied them effectively to real projects.      | ✅    | ☐    | ☐       |
-| 2   | **Learning Ability**                | Proactively absorbed new knowledge from experts and documentation.                               | ✅    | ☐    | ☐       |
-| 3   | **Proactiveness**                   | Independently explored new tools (like Amazon Q, Serverless) to optimize work processes.         | ✅    | ☐    | ☐       |
-| 4   | **Sense of Responsibility**         | Fully completed assigned tasks in group activities and exercises.                                | ✅    | ☐    | ☐       |
-| 5   | **Discipline**                      | Attended program events and sharing sessions fully and on time.                                  | ✅    | ☐    | ☐       |
-| 6   | **Progressive Attitude**            | Willingly listened to feedback from mentors to correct and improve myself.                       | ✅    | ☐    | ☐       |
-| 7   | **Communication**                   | Presented ideas clearly and interacted well with other team members.                             | ☐    | ✅    | ☐       |
-| 8   | **Teamwork**                        | Coordinated smoothly and supported teammates during Hackathon projects.                          | ✅    | ☐    | ☐       |
-| 9   | **Professional Behavior**           | Respected speakers, mentors, and peers within the learning and working environment.              | ✅    | ☐    | ☐       |
-| 10  | **Problem-solving Mindset**         | Analyzed problems flexibly and proposed effective practical solutions.                           | ☐    | ✅    | ☐       |
-| 11  | **Contribution to Project/Org**     | Actively contributed ideas and effort, helping the team achieve good results in competitions.    | ✅    | ☐    | ☐       |
-| 12  | **Overall**                         | The journey provided immense value in both technical knowledge and practical skills.             | ✅    | ☐    | ☐       |
+| 1   | **Professional Knowledge & Skills** | Grasped new AWS and AI concepts and effectively deployed them in the team project.               | ✅   | ☐   | ☐       |
+| 2   | **Learning Ability**                | Proactively researched technical documentation and noted practical methodologies from experts.   | ✅   | ☐   | ☐       |
+| 3   | **Proactiveness**                   | Independently researched and tested Amazon Q and Serverless to optimize the project.             | ✅   | ☐   | ☐       |
+| 4   | **Sense of Responsibility**         | Adhered to project schedules and actively supported resolving complex tasks.                     | ✅   | ☐   | ☐       |
+| 5   | **Discipline**                      | Maintained full and punctual attendance at all events and training sessions.                     | ✅   | ☐   | ☐       |
+| 6   | **Progressive Attitude**            | Receptive to mentor feedback to adjust and perfect technical solutions.                          | ✅   | ☐   | ☐       |
+| 7   | **Communication Skills**            | Capable of internal technical communication, though presentation clarity and pace need improvement.| ☐   | ✅   | ☐       |
+| 8   | **Teamwork**                        | Collaborated effectively, ensuring synchronization in shared workflows.                            | ✅   | ☐   | ☐       |
+| 9   | **Professional Behavior**           | Respected organizational principles and maintained appropriate conduct with all involved parties.  | ✅   | ☐   | ☐       |
+| 10  | **Problem-solving Mindset**         | Applied modular analysis, though occasionally localized bug fixing was not time-optimized.       | ☐   | ✅   | ☐       |
+| 11  | **Overall Contribution**            | Participated across all phases: from conceptualization to programming and final reporting.       | ✅   | ☐   | ☐       |
+| 12  | **Overall Assessment**              | An internship cycle that delivered high value in both theoretical foundations and practical skills.| ✅   | ☐   | ☐       |
 
 ### Areas for Improvement
 
-* **Public Speaking:** Need to practice more confidence when presenting technical projects to a panel or a large audience.
-* **Problem-solving Mindset:** Should cultivate the habit of looking at problems from broader architectural angles before diving into code.
-* **Time Management:** Optimize time allocation more effectively, especially during high-intensity periods like Hackathons.
+* **Presentation Skills:** Need to improve the ability to synthesize and convey information concisely, avoiding verbosity.
+* **Architectural Thinking:** Must cultivate the method of approaching problems from a macro system architecture perspective before focusing on source code details.
+* **Time Management:** Should apply stricter time-boxing techniques to maintain stable performance during high-intensity development phases.

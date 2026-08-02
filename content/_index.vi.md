@@ -9,10 +9,10 @@ chapter: false
 
 ## Thông tin sinh viên
 
-- **Họ và tên:** Cao Tấn Đạt
-- **Mã sinh viên:** 3122410069
-- **Số điện thoại:** 0394660908
-- **Email:** [datcaotan117@gmail.com](mailto:datcaotan117@gmail.com)
+- **Họ và tên:** Lê Nguyễn Anh Đức
+- **Mã sinh viên:** 3122410087
+- **Số điện thoại:** 0822710032
+- **Email:** [lnanhduc12@gmail.com](mailto:lnanhduc12@gmail.com)
 - **Trường:** Trường Đại học Sài Gòn
 - **Chuyên ngành:** Công nghệ thông tin
 - **Lớp chương trình:** FCAJ-SGU-SS3

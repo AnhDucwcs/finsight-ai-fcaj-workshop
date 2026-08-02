@@ -9,10 +9,10 @@ chapter: false
 
 ## Student Information
 
-- **Full name:** Cao Tan Dat
-- **Student ID:** 3122410069
-- **Phone number:** 0394660908
-- **Email:** [datcaotan117@gmail.com](mailto:datcaotan117@gmail.com)
+- **Full name:** Le Nguyen Anh Duc
+- **Student ID:** 3122410087
+- **Phone number:** 0822710032
+- **Email:** [lnanhduc12@gmail.com](mailto:lnanhduc12@gmail.com)
 - **University:** Saigon University
 - **Major:** Information Technology
 - **Program class:** FCAJ-SGU-SS3
