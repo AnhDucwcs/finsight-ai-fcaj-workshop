@@ -23,7 +23,7 @@ chapter: false
 - **Team size:** 2 members
 
 <p style="text-align: center;">
-  <img src="/static/images/avatar.png" alt="Student avatar" width="320">
+  <img src="/images/avatar.png" alt="Student avatar" width="320">
 </p>
 
 ## Report Overview
