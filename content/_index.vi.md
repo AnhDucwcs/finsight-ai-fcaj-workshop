@@ -23,7 +23,7 @@ chapter: false
 - **Quy mô nhóm:** 2 thành viên
 
 <p style="text-align: center;">
-  <img src="/images/avatar.png" alt="Ảnh đại diện sinh viên" width="320">
+  <img src="/static/images/avatar.png" alt="Ảnh đại diện sinh viên" width="320">
 </p>
 
 ## Tổng quan báo cáo
